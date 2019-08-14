@@ -3,7 +3,7 @@
     * ex) _@RequestMapping(method=RequestMethod.GET)_, _@DynamicURL(method=RequestMethod.GET)_ 등
 
 다음은 각 메소드별 특징 및 주의사항입니다.  
-자세한 사용법은 [Examples](https://oss.navercorp.com/da-intern-2019-1h/http-client-lib/wiki/Examples)를 참고하시기 바랍니다.  
+자세한 사용법은 [Examples](https://github.com/KimReady/Http-Client-Lib/wiki/Examples)를 참고하시기 바랍니다.  
 
 GET, DELETE, HEAD
 -----
