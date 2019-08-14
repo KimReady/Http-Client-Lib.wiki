@@ -1,12 +1,12 @@
 목차
 =====
-1. [HttpClient](https://oss.navercorp.com/da-intern-2019-1h/http-client-lib/wiki/HttpClient)
-2. [CallTask](https://oss.navercorp.com/da-intern-2019-1h/http-client-lib/wiki/CallTask)
-3. [URLs](https://oss.navercorp.com/da-intern-2019-1h/http-client-lib/wiki/URLs)
-4. [Http Methods](https://oss.navercorp.com/da-intern-2019-1h/http-client-lib/wiki/Http-Methods)
-5. [Sync/Async](https://oss.navercorp.com/da-intern-2019-1h/http-client-lib/wiki/Sync-Async)
-6. [Options](https://oss.navercorp.com/da-intern-2019-1h/http-client-lib/wiki/Options)
-7. [Examples](https://oss.navercorp.com/da-intern-2019-1h/http-client-lib/wiki/Examples)
+1. [HttpClient](https://github.com/KimReady/Http-Client-Lib/wiki/HttpClient)
+2. [CallTask](https://github.com/KimReady/Http-Client-Lib/wiki/CallTask)
+3. [URLs](https://github.com/KimReady/Http-Client-Lib/wiki/URLs)
+4. [Http Methods](https://github.com/KimReady/Http-Client-Lib/wiki/Http-Methods)
+5. [Sync/Async](https://github.com/KimReady/Http-Client-Lib/wiki/Sync-Async)
+6. [Options](https://github.com/KimReady/Http-Client-Lib/wiki/Options)
+7. [Examples](https://github.com/KimReady/Http-Client-Lib/wiki/Examples)
 
 ***
 Http Client Library
